@@ -1,0 +1,10 @@
+Ejercicio 1: Cliente TCP con parámetros
+Escribe un programa en Java llamado ClienteTCP1.java que acepte dos parámetros
+de entrada en línea de comandos: el nombre del servidor y el número de puerto al
+que conectar.
+El programa debe mostrar:
+	* Un mensaje indicando si la conexión se ha establecido correctamente.
+	* En caso de éxito, mostrar el número de puerto y el nombre del servidor conectado
+	* En caso de error, indicar el motivo:
+		* Nombre de servidor desconocido
+		* No es posible realizar la conexión
