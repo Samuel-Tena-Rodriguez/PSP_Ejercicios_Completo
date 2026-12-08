@@ -1,0 +1,22 @@
+Desarrolla un sistema en Java basado en comunicación Cliente-Servidor mediante sockets TCP,
+que permita consultar información de productos almacenados. La tarea se centra exclusivamente
+en la comunicación entre aplicaciones; no se permite el uso de hilos ni concurrencia.
+Archivo de productos (productos.csv)
+	* codigo;nombre;stock;precio
+	* P001;Tornillos;150;0.15
+	* P002;Arandelas;300;0.10
+	* P003;Alicates;20;8.50
+	
+REQUISITOS TÉCNICOS
+	* Socket y ServerSocket de Java
+	* Flujos: InputStream, OutputStream, PrintWriter, BufferedReader
+	* No usar hilos, ejecutores ni concurrencia
+	* Validación de comandos enviados por el cliente.
+	* Manejo de errores y mensajes claros.
+
+COMANDOS DISPONIBLES
+	* LISTA -> lista de todos los productos.
+	* STOCK <codigo> -> unidades en stock.
+	* PRECIO <codigo> -> precio del producto.
+	* INFO <codigo> -> toda la información del producto.
+	* FIN -> cierra la comunicación correctamente.
